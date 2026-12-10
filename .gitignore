@@ -1,0 +1,48 @@
+# Keep research data and analysis outputs out of the code repository.
+data/
+results/
+output/
+outputs/
+figures/generated/
+
+# Expression matrices and sequencing files
+*.csv
+*.csv.gz
+*.tsv
+*.tsv.gz
+*.txt.gz
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+
+# Model weights and molecular-dynamics data
+*.ckpt
+*.pt
+*.pth
+*.xtc
+*.trr
+*.tpr
+*.gro
+*.dcd
+
+# Generated figures and documents
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.docx
+*.xlsx
+
+# Python caches
+__pycache__/
+*.py[cod]
